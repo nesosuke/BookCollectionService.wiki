@@ -1,0 +1,11 @@
+- https://ja.wikipedia.org/wiki/ISBN#%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%87%E3%82%A3%E3%82%B8%E3%83%83%E3%83%88_2
+- https://developers.google.com/books/
+- https://qiita.com/Hidekazu-Karino/items/3c2edbadbcbf1551c6cf
+- https://docs.python.org/ja/3/library/json.html
+- https://qiita.com/hththt/items/14bfc2bf23192b020371
+- https://note.nkmk.me/python-requests-usage/
+- https://pycamp.pycon.jp/textbook/4_collections.html
+- https://docs.python.org/ja/3/library/csv.html#module-contents
+- https://note.nkmk.me/python-csv-reader-writer/
+- https://requests-docs-ja.readthedocs.io/en/latest/user/quickstart/
+- 
